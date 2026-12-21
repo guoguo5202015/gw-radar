@@ -4532,102 +4532,116 @@
    "deadline": "12月28日",
    "deadline_iso": "",
    "page": true
+  },
+  "https://nstu.gdufs.edu.cn/info/1056/69761.htm": {
+   "title": "关于开展地震受灾学生临时困难补助申请的通知",
+   "url": "https://nstu.gdufs.edu.cn/info/1056/69761.htm",
+   "date": "2026-12-15",
+   "source": "学生工作部",
+   "found": "2026-12-21T16:26+08:00",
+   "score": 2,
+   "pending_hash": "a635bcaf119834287367b2f8fb5d2b348b3cd2e6bfa5d37f3a17860f12c0182f",
+   "pending_reason": "new",
+   "content_hash": "a635bcaf119834287367b2f8fb5d2b348b3cd2e6bfa5d37f3a17860f12c0182f",
+   "deadline": "",
+   "deadline_iso": "",
+   "page": true
   }
  },
  "initialized": true,
  "source_health": {
   "https://internationaloffice.gdufs.edu.cn/gjxm/ztqk.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 5,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/jhsxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/dxpcxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/sxwxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/ljwxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/hsqxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/hzbx.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 2,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/fxjw.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 30,
    "errors": []
   },
   "https://nstu.gdufs.edu.cn/": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 22,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/xsgz/xsdt.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 5,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/gjjl/jlxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 5,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/": {
-   "checked_at": "2026-12-21T09:51+08:00",
-   "items": 13,
+   "checked_at": "2026-12-21T16:26+08:00",
+   "items": 14,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/tzgg1/gjxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 2,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gs/gjxm.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 1,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 25,
    "errors": []
   },
   "https://jwb.gdufs.edu.cn/xwtz/tz.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 4,
    "errors": []
   },
   "https://jwb.gdufs.edu.cn/xwtz/jxtz.htm": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 5,
    "errors": []
   },
   "https://youth.gdufs.edu.cn/": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 10,
    "errors": []
   },
   "https://gwcxcy.gdufs.edu.cn/": {
-   "checked_at": "2026-12-21T09:51+08:00",
+   "checked_at": "2026-12-21T16:26+08:00",
    "items": 19,
    "errors": []
   }
