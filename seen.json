@@ -4578,102 +4578,130 @@
    "deadline": "",
    "deadline_iso": "",
    "page": true
+  },
+  "https://internationaloffice.gdufs.edu.cn/info/1013/18059.htm": {
+   "title": "【春季27SDX015公示】2026-2027-2学期赴新西兰奥克兰大学交流生项目拟推荐名单",
+   "url": "https://internationaloffice.gdufs.edu.cn/info/1013/18059.htm",
+   "date": "2026-12-24",
+   "source": "国际项目·单向派出项目",
+   "priority": 100,
+   "category": "dxpcxm",
+   "found": "2026-12-24T16:20+08:00",
+   "score": 0,
+   "content_hash": "bdb254de93670c96308737c5ed521426dcced1eb454143969e4f1ab3cbfcab7e",
+   "deadline": "",
+   "deadline_iso": "",
+   "page": true
+  },
+  "https://internationaloffice.gdufs.edu.cn/info/1013/18049.htm": {
+   "title": "【春季27SDX014公示】2026-2027-2学期赴加拿大多伦多大学交流生项目拟推荐名单",
+   "url": "https://internationaloffice.gdufs.edu.cn/info/1013/18049.htm",
+   "date": "2026-12-24",
+   "source": "国际项目·单向派出项目",
+   "priority": 100,
+   "category": "dxpcxm",
+   "found": "2026-12-24T16:20+08:00",
+   "score": 0,
+   "content_hash": "50b4905dd63fa78a8288e14caced80e70bbdbfa2f4c85e3f50b588e5a9ce3417",
+   "deadline": "",
+   "deadline_iso": "",
+   "page": true
   }
  },
  "initialized": true,
  "source_health": {
   "https://internationaloffice.gdufs.edu.cn/gjxm/ztqk.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 5,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/jhsxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/dxpcxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/sxwxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/ljwxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/hsqxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/hzbx.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 2,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gjxm/fxjw.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 30,
    "errors": []
   },
   "https://nstu.gdufs.edu.cn/": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 22,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/xsgz/xsdt.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 5,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/gjjl/jlxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 5,
    "errors": []
   },
   "https://kjxy.gdufs.edu.cn/": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 14,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/tzgg1/gjxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 2,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/gs/gjxm.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 1,
    "errors": []
   },
   "https://internationaloffice.gdufs.edu.cn/": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 26,
    "errors": []
   },
   "https://jwb.gdufs.edu.cn/xwtz/tz.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 4,
    "errors": []
   },
   "https://jwb.gdufs.edu.cn/xwtz/jxtz.htm": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 5,
    "errors": []
   },
   "https://youth.gdufs.edu.cn/": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 10,
    "errors": []
   },
   "https://gwcxcy.gdufs.edu.cn/": {
-   "checked_at": "2026-12-24T09:40+08:00",
+   "checked_at": "2026-12-24T16:20+08:00",
    "items": 19,
    "errors": []
   }
